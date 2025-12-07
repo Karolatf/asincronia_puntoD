@@ -1,0 +1,13 @@
+{
+  "name": "ejercicio-asincronia",
+  "version": "1.0.0",
+  "description": "Ejercicios de asincronía en JavaScript",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["javascript", "async", "await", "promises"],
+  "author": "",
+  "license": "ISC"
+}
